@@ -27,3 +27,6 @@ Amacım sadece kod yazmak değil; veritabanı mimarisinden API entegrasyonların
 
 ---
 *Detaylı kod incelemeleri ve mimari yapılar için aşağıdaki depolarıma göz atabilirsiniz.* 👇
+
+🔗 [Geliştirilen Projeler Portföyü (MEY Lojistik, Web Botları, Ses Eklentisi)](https://github.com/Muhammed-Oztoprak/Gelistirilen-projeler)
+🔗 [Hitit Üniversitesi C# Uygulamaları](https://github.com/Muhammed-Oztoprak/Universite-C-Sharp-Uygulamalari)
