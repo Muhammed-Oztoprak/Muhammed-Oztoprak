@@ -1,24 +1,29 @@
-Merhaba, Ben Muhammed Öztoprak! 👋
+# Merhaba, Ben Muhammed Öztoprak! 👋
 
-"Bunu benim yerime neden bir sistem yapmasın?" 🤖
+> *"Bunu benim yerime neden bir sistem yapmasın?"* 🤖
 
-Gündelik işleri otonoma bağlamayı, süreçleri iyileştirmeyi ve hayatı kolaylaştıran sistemler kurmayı tutku haline getirmiş bir geliştiriciyim. Yazılım serüvenime lisede Bilişim Teknolojileri eğitimi alarak çok erken yaşlarda, işin mutfağında başladım. Yazılıma olan bu ilgim ve pratik temelim doğrultusunda şu an Hitit Üniversitesi Bilgisayar Programcılığı bölümünde eğitimime devam ediyorum.
+Gündelik işleri otonoma bağlamayı, süreçleri iyileştirmeyi ve hayatı kolaylaştıran sistemler kurmayı tutku haline getirmiş bir geliştiriciyim. Manuel işlerden ve tekrardan kaçınma refleksimi, süreçleri tamamen otomatize eden mühendislik çözümlerine dönüştürmeyi bir yaşam felsefesi olarak benimsiyorum.
 
-Akademik hedefim: Eğitimimi Bilgisayar Mühendisliği seviyesine taşıyarak pratik tecrübemi akademik bir disiplinle birleştirmek.
+Yazılım serüvenime meslek lisesinde Bilişim Teknolojileri bölümünü bitirerek, işin mutfağında sağlam bir temelle başladım. 
 
-Neler Yapıyorum?
+**Akademik Vizyon & Kariyer Hedefi:**
+Hitit Üniversitesi Bilgisayar Teknolojileri bölümündeki akademik eğitimimi, sektör standartlarındaki projelerle destekleyerek inşa ediyorum. Temel hedefim; DGS ile Bilgisayar Mühendisliği'ne geçiş yaparak pratik mühendislik becerilerimi teorik bir disiplinle taçlandırmak ve Ulusal Staj Programı (USP) kapsamında değer katabileceğim teknik operasyonlarda sahaya inmek.
 
-Temel felsefem; önce kendi hayatımı kolaylaştıracak, ardından da sektöre fayda sağlayacak sistemler inşa etmek. Amacım sadece kod yazmak değil, sürdürülebilir ve verimli çözümler üretmek.
+## 🚀 Neler Geliştiriyorum?
 
-🎙️ Akıllı Ses Eklentisi: Tarayıcı deneyimini otomatize eden ve hızlandıran araçlar.
+Amacım sadece kod yazmak değil; veritabanı mimarisinden API entegrasyonlarına kadar düşünülmüş, sürdürülebilir ve otonom sistemler inşa etmek.
 
-🚌 Aktarmalı Yolcu Sistemi (MEY Lojistik): Lojistik ve operasyonel süreçlerin algoritmik olarak yönetildiği karmaşık yapılar.
+* 📦 **MEY Lojistik & Envanter Otomasyonu:** Manuel veri girişlerini ortadan kaldıran; SQL Trigger, Stored Procedure ve View yapılarıyla güçlendirilmiş kurumsal düzeyde bir envanter/ERP sistemi.
+* 🚌 **Aktarmalı Yolcu Sistemi (Mikroservis Botları):** Farklı firmaların kapalı API ve HTML DOM yapılarını tersine mühendislikle (Reverse Engineering) çözümleyerek çalışan, otonom veri kazıma (Web Scraping) ve merkezi havuz sistemi.
+* 🎧 **Akıllı Tarayıcı Ses Yöneticisi:** Web Audio API ve Chrome Extension mimarisi kullanılarak geliştirilen, sekme bazlı ses izolasyonu ve dinamik ekolayzır (EQ) sağlayan tarayıcı aracı.
+* 🧠 **Cortex (Akıllı Yönlendirme Paneli):** Kişisel verimliliği artırmak için tasarlanmış, çeşitli uygulamalarla senkronize çalışan asistan ve not defteri ekosistemi.
+* 💻 **C# Konsol ve Algoritma Projeleri:** Temel algoritmik düşünceyi ve veri yapılarını test eden, asenkron işlemleri barındıran mühendislik pratikleri.
 
-🧠 Cortex (Akıllı Yönlendirme Paneli): Çeşitli uygulamalarla senkronize çalışan, kişisel asistan ve not defteri ekosistemi.
+## 🛠️ Teknolojiler & Araçlar
 
-💻 Akademik Projeler: Üniversite eğitimim boyunca edindiğim yeni teknolojileri anında pratiğe döktüğüm çeşitli uygulamalar.
+* **Backend & Veritabanı:** C#, PHP, MySQL (Relational Schema, Audit Logs, Triggers), REST/JSON Parsing
+* **Frontend:** JavaScript (ES6+), HTML5, CSS3, Bootstrap 5, Chrome Extension API
+* **Kavramlar & Mimariler:** Object-Oriented Programming (OOP), PRG Pattern, Web Scraping (cURL, DOMXPath), Session/Cookie Yönetimi
 
-🛠️ Teknolojiler & Araçlar
-
-📈 GitHub İstatistiklerim
-
+---
+*Detaylı kod incelemeleri ve mimari yapılar için aşağıdaki depolarıma göz atabilirsiniz.* 👇
