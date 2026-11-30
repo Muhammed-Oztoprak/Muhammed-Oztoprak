@@ -1,15 +1,15 @@
-# Merhaba, Ben Muhammed Öztoprak! 👋
+# Merhaba, Ben Muhammed Öztoprak 
 
-> *"Bunu benim yerime neden bir sistem yapmasın?"* 🤖
+> *"Bunu benim yerime neden bir sistem yapmasın?"* 
 
 Gündelik işleri otonoma bağlamayı, süreçleri iyileştirmeyi ve hayatı kolaylaştıran sistemler kurmayı tutku haline getirmiş bir geliştiriciyim. Manuel işlerden ve tekrardan kaçınma refleksimi, süreçleri tamamen otomatize eden mühendislik çözümlerine dönüştürmeyi bir yaşam felsefesi olarak benimsiyorum.
 
 Yazılım serüvenime meslek lisesinde Bilişim Teknolojileri bölümünü bitirerek, işin mutfağında sağlam bir temelle başladım. 
 
 **Akademik Vizyon & Kariyer Hedefi:**
-Hitit Üniversitesi Bilgisayar Teknolojileri bölümündeki akademik eğitimimi, sektör standartlarındaki projelerle destekleyerek inşa ediyorum. Temel hedefim; DGS ile Bilgisayar Mühendisliği'ne geçiş yaparak pratik mühendislik becerilerimi teorik bir disiplinle taçlandırmak ve Ulusal Staj Programı (USP) kapsamında değer katabileceğim teknik operasyonlarda sahaya inmek.
+Hitit Üniversitesi Bilgisayar Teknolojileri bölümündeki akademik eğitimimi, sektör standartlarındaki projelerle destekleyerek inşa ediyorum. Temel hedefim; DGS ile Bilgisayar Mühendisliği'ne geçiş yaparak pratik mühendislik becerilerimi teorik bir disiplinle taçlandırmak. 
 
-## 🚀 Neler Geliştiriyorum?
+##  Neler Geliştiriyorum?
 
 Amacım sadece kod yazmak değil; veritabanı mimarisinden API entegrasyonlarına kadar düşünülmüş, sürdürülebilir ve otonom sistemler inşa etmek.
 
